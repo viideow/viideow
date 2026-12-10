@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Redirecting...</title>
+  <meta http-equiv="refresh" content="0; url=/watch.html">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%233b82f6'/%3E%3Cpath d='M40 30 L75 50 L40 70 Z' fill='white'/%3E%3C/svg%3E" />
+</head>
+
+<body>
+  <script>
+    // Redirect instan 
+    (function () {
+      var target = '/watch.html';
+      // Ganti entri history saat ini dengan homepage (bukan push), supaya Back tidak loop
+      try {
+        location.replace(target);
+      } catch (e) {
+        location.href = target;
+      }
+    })();
+  </script>
+</body>
+
+</html>
